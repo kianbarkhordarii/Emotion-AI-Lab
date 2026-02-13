@@ -1,0 +1,9 @@
+# Core Data Analytics
+pandas
+numpy
+
+# Image Processing & GUI Support
+Pillow
+
+# Excel Integration
+openpyxl

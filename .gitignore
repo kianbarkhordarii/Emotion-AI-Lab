@@ -1,0 +1,13 @@
+# Data Files (Keep your research private)
+person.xlsx
+qalat.xlsx
+
+# Python & Environment
+__pycache__/
+*.pyc
+.env
+.venv/
+
+# OS Files
+.DS_Store
+Thumbs.db
